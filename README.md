@@ -2,6 +2,8 @@
 ### Synthetic Turbine Predictive Maintenance & Intelligent Fault Detection
 
 **Repository:** https://github.com/Skannan03/NLC-Turbine-AI  
+**Project Link** https://nlc-turbine-ai.streamlit.app/ 
+
 **Technology:** Python, Streamlit, TensorFlow/Keras, Scikit-learn, Pandas, Plotly  
 **Project type:** Independent industrial AI prototype for internship demonstration
 
