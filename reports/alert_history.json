@@ -1,0 +1,4235 @@
+[
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.835,
+    "forecast_vibration_mm_s": 1.544,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 13:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.272,
+    "vibration_mm_s": 1.555
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.414,
+    "forecast_vibration_mm_s": 1.524,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 13:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.42,
+    "vibration_mm_s": 1.488
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.491,
+    "forecast_vibration_mm_s": 1.527,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 14:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.383,
+    "vibration_mm_s": 1.53
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.375,
+    "forecast_vibration_mm_s": 1.526,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 14:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.184,
+    "vibration_mm_s": 1.427
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.281,
+    "forecast_vibration_mm_s": 1.525,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 15:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.532,
+    "vibration_mm_s": 1.523
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.22,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 15:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.792,
+    "vibration_mm_s": 1.526
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.151,
+    "forecast_vibration_mm_s": 1.516,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 16:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.078,
+    "vibration_mm_s": 1.415
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.1,
+    "forecast_vibration_mm_s": 1.511,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 16:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.265,
+    "vibration_mm_s": 1.604
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.122,
+    "forecast_vibration_mm_s": 1.513,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 17:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.356,
+    "vibration_mm_s": 1.266
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.104,
+    "forecast_vibration_mm_s": 1.511,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 17:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.985,
+    "vibration_mm_s": 1.506
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.256,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 18:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.372,
+    "vibration_mm_s": 1.584
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.235,
+    "forecast_vibration_mm_s": 1.516,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 18:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 60.876,
+    "vibration_mm_s": 1.472
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 62.171,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 19:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 60.541,
+    "vibration_mm_s": 1.703
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.185,
+    "forecast_vibration_mm_s": 1.513,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 19:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.3,
+    "vibration_mm_s": 1.497
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.276,
+    "forecast_vibration_mm_s": 1.517,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 20:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.249,
+    "vibration_mm_s": 1.369
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.435,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 20:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.709,
+    "vibration_mm_s": 1.406
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.479,
+    "forecast_vibration_mm_s": 1.524,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 21:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.647,
+    "vibration_mm_s": 1.558
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.446,
+    "forecast_vibration_mm_s": 1.525,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 21:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.566,
+    "vibration_mm_s": 1.523
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.634,
+    "forecast_vibration_mm_s": 1.531,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 22:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.481,
+    "vibration_mm_s": 1.603
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.652,
+    "forecast_vibration_mm_s": 1.532,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 22:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.874,
+    "vibration_mm_s": 1.687
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.914,
+    "forecast_vibration_mm_s": 1.552,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 23:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.924,
+    "vibration_mm_s": 1.549
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.896,
+    "forecast_vibration_mm_s": 1.547,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-30 23:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.157,
+    "vibration_mm_s": 1.527
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.909,
+    "forecast_vibration_mm_s": 1.547,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 00:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.512,
+    "vibration_mm_s": 1.553
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.165,
+    "forecast_vibration_mm_s": 1.554,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 00:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.224,
+    "vibration_mm_s": 1.444
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 63.29,
+    "forecast_vibration_mm_s": 1.56,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 01:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.878,
+    "vibration_mm_s": 1.811
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.617,
+    "forecast_vibration_mm_s": 1.565,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 01:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.4,
+    "vibration_mm_s": 1.393
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.559,
+    "forecast_vibration_mm_s": 1.565,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 02:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.653,
+    "vibration_mm_s": 1.549
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.797,
+    "forecast_vibration_mm_s": 1.58,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 02:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.34,
+    "vibration_mm_s": 1.524
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.799,
+    "forecast_vibration_mm_s": 1.577,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 03:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.861,
+    "vibration_mm_s": 1.534
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.845,
+    "forecast_vibration_mm_s": 1.575,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 03:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.078,
+    "vibration_mm_s": 1.697
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 63.88,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 04:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.949,
+    "vibration_mm_s": 1.638
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.995,
+    "forecast_vibration_mm_s": 1.588,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 04:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.391,
+    "vibration_mm_s": 1.64
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.983,
+    "forecast_vibration_mm_s": 1.582,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 05:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.983,
+    "vibration_mm_s": 1.619
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.949,
+    "forecast_vibration_mm_s": 1.577,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 05:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.983,
+    "vibration_mm_s": 1.511
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.956,
+    "forecast_vibration_mm_s": 1.576,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 06:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.49,
+    "vibration_mm_s": 1.588
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 64.021,
+    "forecast_vibration_mm_s": 1.587,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 06:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.305,
+    "vibration_mm_s": 1.676
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.926,
+    "forecast_vibration_mm_s": 1.584,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 07:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.672,
+    "vibration_mm_s": 1.676
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.958,
+    "forecast_vibration_mm_s": 1.58,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 07:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.023,
+    "vibration_mm_s": 1.557
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.91,
+    "forecast_vibration_mm_s": 1.576,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 08:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.455,
+    "vibration_mm_s": 1.478
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.751,
+    "forecast_vibration_mm_s": 1.576,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 08:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.505,
+    "vibration_mm_s": 1.537
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.677,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 09:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.156,
+    "vibration_mm_s": 1.738
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.616,
+    "forecast_vibration_mm_s": 1.572,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 09:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.367,
+    "vibration_mm_s": 1.536
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.563,
+    "forecast_vibration_mm_s": 1.574,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 10:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.324,
+    "vibration_mm_s": 1.615
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.261,
+    "forecast_vibration_mm_s": 1.565,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 10:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.319,
+    "vibration_mm_s": 1.579
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.234,
+    "forecast_vibration_mm_s": 1.559,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 11:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.941,
+    "vibration_mm_s": 1.36
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.155,
+    "forecast_vibration_mm_s": 1.556,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 11:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.434,
+    "vibration_mm_s": 1.524
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.009,
+    "forecast_vibration_mm_s": 1.547,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 12:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.94,
+    "vibration_mm_s": 1.64
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.929,
+    "forecast_vibration_mm_s": 1.549,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 12:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.411,
+    "vibration_mm_s": 1.49
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.54,
+    "forecast_vibration_mm_s": 1.537,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 13:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.797,
+    "vibration_mm_s": 1.635
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.614,
+    "forecast_vibration_mm_s": 1.535,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 13:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.661,
+    "vibration_mm_s": 1.679
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.489,
+    "forecast_vibration_mm_s": 1.527,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 14:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.246,
+    "vibration_mm_s": 1.683
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.48,
+    "forecast_vibration_mm_s": 1.525,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 14:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.289,
+    "vibration_mm_s": 1.578
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.416,
+    "forecast_vibration_mm_s": 1.526,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 15:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.227,
+    "vibration_mm_s": 1.48
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.264,
+    "forecast_vibration_mm_s": 1.52,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 15:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.197,
+    "vibration_mm_s": 1.508
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 62.182,
+    "forecast_vibration_mm_s": 1.518,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 16:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.073,
+    "vibration_mm_s": 1.339
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.189,
+    "forecast_vibration_mm_s": 1.511,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 16:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.606,
+    "vibration_mm_s": 1.291
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.142,
+    "forecast_vibration_mm_s": 1.513,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 17:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.828,
+    "vibration_mm_s": 1.497
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.075,
+    "forecast_vibration_mm_s": 1.509,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 17:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.368,
+    "vibration_mm_s": 1.404
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.129,
+    "forecast_vibration_mm_s": 1.512,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 18:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.069,
+    "vibration_mm_s": 1.528
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.174,
+    "forecast_vibration_mm_s": 1.513,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 18:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.666,
+    "vibration_mm_s": 1.667
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.192,
+    "forecast_vibration_mm_s": 1.52,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 19:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.909,
+    "vibration_mm_s": 1.329
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 62.189,
+    "forecast_vibration_mm_s": 1.516,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 19:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 59.94,
+    "vibration_mm_s": 1.563
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.326,
+    "forecast_vibration_mm_s": 1.523,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 20:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.123,
+    "vibration_mm_s": 1.518
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.345,
+    "forecast_vibration_mm_s": 1.515,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 20:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.68,
+    "vibration_mm_s": 1.649
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.445,
+    "forecast_vibration_mm_s": 1.526,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 21:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.289,
+    "vibration_mm_s": 1.464
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.541,
+    "forecast_vibration_mm_s": 1.53,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 21:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.758,
+    "vibration_mm_s": 1.434
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.677,
+    "forecast_vibration_mm_s": 1.538,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 22:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.218,
+    "vibration_mm_s": 1.483
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.749,
+    "forecast_vibration_mm_s": 1.539,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 22:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.898,
+    "vibration_mm_s": 1.59
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.84,
+    "forecast_vibration_mm_s": 1.541,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 23:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.514,
+    "vibration_mm_s": 1.534
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.934,
+    "forecast_vibration_mm_s": 1.549,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-01-31 23:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.183,
+    "vibration_mm_s": 1.376
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.02,
+    "forecast_vibration_mm_s": 1.546,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 00:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.587,
+    "vibration_mm_s": 1.427
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.217,
+    "forecast_vibration_mm_s": 1.56,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 00:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.672,
+    "vibration_mm_s": 1.47
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.215,
+    "forecast_vibration_mm_s": 1.563,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 01:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.61,
+    "vibration_mm_s": 1.533
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.574,
+    "forecast_vibration_mm_s": 1.577,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 01:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.833,
+    "vibration_mm_s": 1.336
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.663,
+    "forecast_vibration_mm_s": 1.567,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 02:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.966,
+    "vibration_mm_s": 1.676
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.568,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 02:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 65.046,
+    "vibration_mm_s": 1.665
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.858,
+    "forecast_vibration_mm_s": 1.582,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 03:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 65.01,
+    "vibration_mm_s": 1.46
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.813,
+    "forecast_vibration_mm_s": 1.575,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 03:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.833,
+    "vibration_mm_s": 1.52
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 64.027,
+    "forecast_vibration_mm_s": 1.587,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 04:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.208,
+    "vibration_mm_s": 1.64
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.831,
+    "forecast_vibration_mm_s": 1.574,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 04:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.092,
+    "vibration_mm_s": 1.674
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 64.012,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 05:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.041,
+    "vibration_mm_s": 1.554
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.965,
+    "forecast_vibration_mm_s": 1.587,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 05:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.557,
+    "vibration_mm_s": 1.72
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 64.011,
+    "forecast_vibration_mm_s": 1.588,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 06:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.267,
+    "vibration_mm_s": 1.508
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.969,
+    "forecast_vibration_mm_s": 1.581,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 06:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.659,
+    "vibration_mm_s": 1.506
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.972,
+    "forecast_vibration_mm_s": 1.587,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 07:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.83,
+    "vibration_mm_s": 1.581
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.87,
+    "forecast_vibration_mm_s": 1.579,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 07:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.039,
+    "vibration_mm_s": 1.677
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.811,
+    "forecast_vibration_mm_s": 1.575,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 08:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.277,
+    "vibration_mm_s": 1.653
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.748,
+    "forecast_vibration_mm_s": 1.575,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 08:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.888,
+    "vibration_mm_s": 1.62
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.823,
+    "forecast_vibration_mm_s": 1.572,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 09:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.571,
+    "vibration_mm_s": 1.416
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.742,
+    "forecast_vibration_mm_s": 1.572,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 09:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.06,
+    "vibration_mm_s": 1.554
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.482,
+    "forecast_vibration_mm_s": 1.567,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 10:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.631,
+    "vibration_mm_s": 1.497
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.204,
+    "forecast_vibration_mm_s": 1.559,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 10:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.374,
+    "vibration_mm_s": 1.573
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.423,
+    "forecast_vibration_mm_s": 1.565,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 11:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.971,
+    "vibration_mm_s": 1.772
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.155,
+    "forecast_vibration_mm_s": 1.556,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 11:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.429,
+    "vibration_mm_s": 1.636
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.064,
+    "forecast_vibration_mm_s": 1.552,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 12:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.68,
+    "vibration_mm_s": 1.5675
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.903,
+    "forecast_vibration_mm_s": 1.552,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 12:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.966,
+    "vibration_mm_s": 1.557
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.783,
+    "forecast_vibration_mm_s": 1.542,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 13:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.261,
+    "vibration_mm_s": 1.456
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.725,
+    "forecast_vibration_mm_s": 1.535,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 13:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.385,
+    "vibration_mm_s": 1.602
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.443,
+    "forecast_vibration_mm_s": 1.525,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 14:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.491,
+    "vibration_mm_s": 1.591
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.335,
+    "forecast_vibration_mm_s": 1.522,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 14:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.259,
+    "vibration_mm_s": 1.591
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.316,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 15:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.213,
+    "vibration_mm_s": 1.618
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.245,
+    "forecast_vibration_mm_s": 1.522,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 15:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.395,
+    "vibration_mm_s": 1.482
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.106,
+    "forecast_vibration_mm_s": 1.51,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 16:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.23,
+    "vibration_mm_s": 1.564
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.224,
+    "forecast_vibration_mm_s": 1.52,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 16:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.816,
+    "vibration_mm_s": 1.292
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.14,
+    "forecast_vibration_mm_s": 1.513,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 17:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 60.873,
+    "vibration_mm_s": 1.381
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 62.137,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 17:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.479,
+    "vibration_mm_s": 1.736
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 62.085,
+    "forecast_vibration_mm_s": 1.511,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 18:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 60.926,
+    "vibration_mm_s": 1.439
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.181,
+    "forecast_vibration_mm_s": 1.513,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 18:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.218,
+    "vibration_mm_s": 1.296
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.235,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 19:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.02,
+    "vibration_mm_s": 1.384
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.123,
+    "forecast_vibration_mm_s": 1.512,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 19:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.352,
+    "vibration_mm_s": 1.616
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.266,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 20:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 60.764,
+    "vibration_mm_s": 1.551
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.213,
+    "forecast_vibration_mm_s": 1.511,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 20:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.333,
+    "vibration_mm_s": 1.573
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.516,
+    "forecast_vibration_mm_s": 1.53,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 21:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.032,
+    "vibration_mm_s": 1.714
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.517,
+    "forecast_vibration_mm_s": 1.527,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 21:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.908,
+    "vibration_mm_s": 1.606
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.595,
+    "forecast_vibration_mm_s": 1.529,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 22:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.377,
+    "vibration_mm_s": 1.659
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.77,
+    "forecast_vibration_mm_s": 1.538,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 22:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.447,
+    "vibration_mm_s": 1.538
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.859,
+    "forecast_vibration_mm_s": 1.541,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 23:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.114,
+    "vibration_mm_s": 1.66
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.952,
+    "forecast_vibration_mm_s": 1.556,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-01 23:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.551,
+    "vibration_mm_s": 1.545
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.242,
+    "forecast_vibration_mm_s": 1.552,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 00:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.554,
+    "vibration_mm_s": 1.559
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.36,
+    "forecast_vibration_mm_s": 1.564,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 00:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.332,
+    "vibration_mm_s": 1.538
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.236,
+    "forecast_vibration_mm_s": 1.561,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 01:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.294,
+    "vibration_mm_s": 1.508
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.427,
+    "forecast_vibration_mm_s": 1.558,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 01:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.648,
+    "vibration_mm_s": 1.566
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.645,
+    "forecast_vibration_mm_s": 1.564,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 02:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.428,
+    "vibration_mm_s": 1.487
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.699,
+    "forecast_vibration_mm_s": 1.57,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 02:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.614,
+    "vibration_mm_s": 1.548
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.712,
+    "forecast_vibration_mm_s": 1.574,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 03:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.571,
+    "vibration_mm_s": 1.505
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.834,
+    "forecast_vibration_mm_s": 1.572,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 03:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.16,
+    "vibration_mm_s": 1.687
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.897,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 04:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 65.127,
+    "vibration_mm_s": 1.501
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.792,
+    "forecast_vibration_mm_s": 1.584,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 04:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.801,
+    "vibration_mm_s": 1.651
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.927,
+    "forecast_vibration_mm_s": 1.579,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 05:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.457,
+    "vibration_mm_s": 1.644
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.982,
+    "forecast_vibration_mm_s": 1.583,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 05:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 65.35,
+    "vibration_mm_s": 1.669
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 64.007,
+    "forecast_vibration_mm_s": 1.585,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 06:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.151,
+    "vibration_mm_s": 1.626
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.999,
+    "forecast_vibration_mm_s": 1.587,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 06:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.872,
+    "vibration_mm_s": 1.657
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.932,
+    "forecast_vibration_mm_s": 1.584,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 07:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.295,
+    "vibration_mm_s": 1.513
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.908,
+    "forecast_vibration_mm_s": 1.584,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 07:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.473,
+    "vibration_mm_s": 1.623
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.855,
+    "forecast_vibration_mm_s": 1.579,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 08:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.382,
+    "vibration_mm_s": 1.713
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.748,
+    "forecast_vibration_mm_s": 1.58,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 08:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 65.105,
+    "vibration_mm_s": 1.489
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.767,
+    "forecast_vibration_mm_s": 1.574,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 09:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.482,
+    "vibration_mm_s": 1.489
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.51,
+    "forecast_vibration_mm_s": 1.565,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 09:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.363,
+    "vibration_mm_s": 1.628
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.473,
+    "forecast_vibration_mm_s": 1.559,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 10:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.502,
+    "vibration_mm_s": 1.551
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.309,
+    "forecast_vibration_mm_s": 1.562,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 10:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.168,
+    "vibration_mm_s": 1.551
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.288,
+    "forecast_vibration_mm_s": 1.564,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 11:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.385,
+    "vibration_mm_s": 1.475
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.055,
+    "forecast_vibration_mm_s": 1.557,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 11:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.747,
+    "vibration_mm_s": 1.516
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.928,
+    "forecast_vibration_mm_s": 1.555,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 12:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.257,
+    "vibration_mm_s": 1.476
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.777,
+    "forecast_vibration_mm_s": 1.547,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 12:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.108,
+    "vibration_mm_s": 1.671
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.719,
+    "forecast_vibration_mm_s": 1.543,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 13:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.894,
+    "vibration_mm_s": 1.514
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.505,
+    "forecast_vibration_mm_s": 1.538,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 13:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.046,
+    "vibration_mm_s": 1.571
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.612,
+    "forecast_vibration_mm_s": 1.532,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 14:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.403,
+    "vibration_mm_s": 1.534
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.436,
+    "forecast_vibration_mm_s": 1.53,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 14:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.635,
+    "vibration_mm_s": 1.492
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.234,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 15:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.68,
+    "vibration_mm_s": 1.462
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.326,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 15:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.778,
+    "vibration_mm_s": 1.632
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.182,
+    "forecast_vibration_mm_s": 1.515,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 16:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.32,
+    "vibration_mm_s": 1.428
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.178,
+    "forecast_vibration_mm_s": 1.512,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 16:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.618,
+    "vibration_mm_s": 1.436
+  },
+  {
+    "severity": "warning",
+    "reasons": [
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "forecast_bearing_temp_c": 62.171,
+    "forecast_vibration_mm_s": 1.512,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 17:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.668,
+    "vibration_mm_s": 1.288
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.193,
+    "forecast_vibration_mm_s": 1.516,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 17:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.431,
+    "vibration_mm_s": 1.284
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.134,
+    "forecast_vibration_mm_s": 1.515,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 18:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.035,
+    "vibration_mm_s": 1.424
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.143,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 18:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.088,
+    "vibration_mm_s": 1.408
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.236,
+    "forecast_vibration_mm_s": 1.513,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 19:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.594,
+    "vibration_mm_s": 1.466
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.261,
+    "forecast_vibration_mm_s": 1.517,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 19:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.842,
+    "vibration_mm_s": 1.479
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.264,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 20:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.973,
+    "vibration_mm_s": 1.47
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.348,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 20:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.047,
+    "vibration_mm_s": 1.479
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.303,
+    "forecast_vibration_mm_s": 1.516,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 21:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.31,
+    "vibration_mm_s": 1.471
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.581,
+    "forecast_vibration_mm_s": 1.534,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 21:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.771,
+    "vibration_mm_s": 1.495
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.63,
+    "forecast_vibration_mm_s": 1.532,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 22:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.307,
+    "vibration_mm_s": 1.375
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.703,
+    "forecast_vibration_mm_s": 1.541,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 22:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.807,
+    "vibration_mm_s": 1.308
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.732,
+    "forecast_vibration_mm_s": 1.533,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 23:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.292,
+    "vibration_mm_s": 1.47
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.882,
+    "forecast_vibration_mm_s": 1.545,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-02 23:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.548,
+    "vibration_mm_s": 1.59
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.197,
+    "forecast_vibration_mm_s": 1.544,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 00:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.325,
+    "vibration_mm_s": 1.407
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.256,
+    "forecast_vibration_mm_s": 1.562,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 00:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.189,
+    "vibration_mm_s": 1.567
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.259,
+    "forecast_vibration_mm_s": 1.555,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 01:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.989,
+    "vibration_mm_s": 1.49
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.45,
+    "forecast_vibration_mm_s": 1.56,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 01:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.356,
+    "vibration_mm_s": 1.534
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.595,
+    "forecast_vibration_mm_s": 1.57,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 02:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.465,
+    "vibration_mm_s": 1.52
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.701,
+    "forecast_vibration_mm_s": 1.572,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 02:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.281,
+    "vibration_mm_s": 1.575
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.769,
+    "forecast_vibration_mm_s": 1.582,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 03:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.124,
+    "vibration_mm_s": 1.741
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.887,
+    "forecast_vibration_mm_s": 1.581,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 03:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.378,
+    "vibration_mm_s": 1.707
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.817,
+    "forecast_vibration_mm_s": 1.572,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 04:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.54,
+    "vibration_mm_s": 1.78
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.988,
+    "forecast_vibration_mm_s": 1.585,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 04:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.325,
+    "vibration_mm_s": 1.607
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.968,
+    "forecast_vibration_mm_s": 1.573,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 05:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.832,
+    "vibration_mm_s": 1.508
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.963,
+    "forecast_vibration_mm_s": 1.586,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 05:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.375,
+    "vibration_mm_s": 1.688
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.968,
+    "forecast_vibration_mm_s": 1.59,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 06:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.221,
+    "vibration_mm_s": 1.608
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 64.152,
+    "forecast_vibration_mm_s": 1.6,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 06:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.368,
+    "vibration_mm_s": 1.73
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.945,
+    "forecast_vibration_mm_s": 1.586,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 07:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.743,
+    "vibration_mm_s": 1.614
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.896,
+    "forecast_vibration_mm_s": 1.585,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 07:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.159,
+    "vibration_mm_s": 1.51
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.848,
+    "forecast_vibration_mm_s": 1.579,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 08:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.694,
+    "vibration_mm_s": 1.65
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.715,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 08:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.02,
+    "vibration_mm_s": 1.461
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.797,
+    "forecast_vibration_mm_s": 1.573,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 09:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.607,
+    "vibration_mm_s": 1.542
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.535,
+    "forecast_vibration_mm_s": 1.57,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 09:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.545,
+    "vibration_mm_s": 1.511
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.564,
+    "forecast_vibration_mm_s": 1.57,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 10:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.878,
+    "vibration_mm_s": 1.441
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.371,
+    "forecast_vibration_mm_s": 1.555,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 10:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.086,
+    "vibration_mm_s": 1.586
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.217,
+    "forecast_vibration_mm_s": 1.558,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 11:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.422,
+    "vibration_mm_s": 1.528
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.06,
+    "forecast_vibration_mm_s": 1.553,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 11:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.277,
+    "vibration_mm_s": 1.736
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.861,
+    "forecast_vibration_mm_s": 1.552,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 12:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.633,
+    "vibration_mm_s": 1.591
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.741,
+    "forecast_vibration_mm_s": 1.544,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 12:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.559,
+    "vibration_mm_s": 1.793
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.726,
+    "forecast_vibration_mm_s": 1.54,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 13:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.399,
+    "vibration_mm_s": 1.571
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.763,
+    "forecast_vibration_mm_s": 1.535,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 13:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.045,
+    "vibration_mm_s": 1.541
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.679,
+    "forecast_vibration_mm_s": 1.539,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 14:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.856,
+    "vibration_mm_s": 1.37
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.313,
+    "forecast_vibration_mm_s": 1.523,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 14:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.622,
+    "vibration_mm_s": 1.402
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.399,
+    "forecast_vibration_mm_s": 1.522,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 15:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.907,
+    "vibration_mm_s": 1.531
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.345,
+    "forecast_vibration_mm_s": 1.519,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 15:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.017,
+    "vibration_mm_s": 1.484
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.176,
+    "forecast_vibration_mm_s": 1.517,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 16:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.178,
+    "vibration_mm_s": 1.419
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.141,
+    "forecast_vibration_mm_s": 1.512,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 16:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.049,
+    "vibration_mm_s": 1.416
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.091,
+    "forecast_vibration_mm_s": 1.512,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 17:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.077,
+    "vibration_mm_s": 1.498
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.069,
+    "forecast_vibration_mm_s": 1.51,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 17:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.536,
+    "vibration_mm_s": 1.522
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.024,
+    "forecast_vibration_mm_s": 1.507,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 18:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 60.807,
+    "vibration_mm_s": 1.395
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.222,
+    "forecast_vibration_mm_s": 1.516,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 18:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.693,
+    "vibration_mm_s": 1.532
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.241,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 19:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.354,
+    "vibration_mm_s": 1.591
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.185,
+    "forecast_vibration_mm_s": 1.515,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 19:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.237,
+    "vibration_mm_s": 1.436
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.211,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 20:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 60.662,
+    "vibration_mm_s": 1.507
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.295,
+    "forecast_vibration_mm_s": 1.521,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 20:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.787,
+    "vibration_mm_s": 1.585
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.352,
+    "forecast_vibration_mm_s": 1.516,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 21:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.531,
+    "vibration_mm_s": 1.5
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.599,
+    "forecast_vibration_mm_s": 1.524,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 21:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.927,
+    "vibration_mm_s": 1.548
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.716,
+    "forecast_vibration_mm_s": 1.535,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 22:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.587,
+    "vibration_mm_s": 1.704
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.593,
+    "forecast_vibration_mm_s": 1.533,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 22:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.016,
+    "vibration_mm_s": 1.76
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.802,
+    "forecast_vibration_mm_s": 1.541,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 23:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.913,
+    "vibration_mm_s": 1.527
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.933,
+    "forecast_vibration_mm_s": 1.552,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-03 23:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.467,
+    "vibration_mm_s": 1.509
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.119,
+    "forecast_vibration_mm_s": 1.552,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 00:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.586,
+    "vibration_mm_s": 1.536
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.118,
+    "forecast_vibration_mm_s": 1.56,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 00:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.654,
+    "vibration_mm_s": 1.597
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.341,
+    "forecast_vibration_mm_s": 1.562,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 01:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.827,
+    "vibration_mm_s": 1.58
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.561,
+    "forecast_vibration_mm_s": 1.574,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 01:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.72,
+    "vibration_mm_s": 1.626
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.447,
+    "forecast_vibration_mm_s": 1.556,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 02:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.024,
+    "vibration_mm_s": 1.638
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.654,
+    "forecast_vibration_mm_s": 1.572,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 02:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.741,
+    "vibration_mm_s": 1.567
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.757,
+    "forecast_vibration_mm_s": 1.566,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 03:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.403,
+    "vibration_mm_s": 1.564
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.922,
+    "forecast_vibration_mm_s": 1.573,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 03:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.145,
+    "vibration_mm_s": 1.454
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.851,
+    "forecast_vibration_mm_s": 1.575,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 04:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.417,
+    "vibration_mm_s": 1.744
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.855,
+    "forecast_vibration_mm_s": 1.581,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 04:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.186,
+    "vibration_mm_s": 1.704
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 64.084,
+    "forecast_vibration_mm_s": 1.585,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 05:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.248,
+    "vibration_mm_s": 1.713
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.966,
+    "forecast_vibration_mm_s": 1.586,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 05:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.589,
+    "vibration_mm_s": 1.532
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.934,
+    "forecast_vibration_mm_s": 1.581,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 06:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 65.096,
+    "vibration_mm_s": 1.564
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.967,
+    "forecast_vibration_mm_s": 1.58,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 06:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.835,
+    "vibration_mm_s": 1.598
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.903,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 07:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.588,
+    "vibration_mm_s": 1.555
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.786,
+    "forecast_vibration_mm_s": 1.579,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 07:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.864,
+    "vibration_mm_s": 1.591
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.914,
+    "forecast_vibration_mm_s": 1.578,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 08:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.532,
+    "vibration_mm_s": 1.475
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.741,
+    "forecast_vibration_mm_s": 1.573,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 08:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.718,
+    "vibration_mm_s": 1.484
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.787,
+    "forecast_vibration_mm_s": 1.574,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 09:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.437,
+    "vibration_mm_s": 1.45
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.686,
+    "forecast_vibration_mm_s": 1.577,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 09:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 64.502,
+    "vibration_mm_s": 1.519
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.442,
+    "forecast_vibration_mm_s": 1.563,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 10:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.06,
+    "vibration_mm_s": 1.583
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.288,
+    "forecast_vibration_mm_s": 1.556,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 10:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.047,
+    "vibration_mm_s": 1.526
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.145,
+    "forecast_vibration_mm_s": 1.555,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 11:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.38,
+    "vibration_mm_s": 1.482
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 63.103,
+    "forecast_vibration_mm_s": 1.556,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 11:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.012,
+    "vibration_mm_s": 1.625
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.911,
+    "forecast_vibration_mm_s": 1.547,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 12:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.082,
+    "vibration_mm_s": 1.743
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.849,
+    "forecast_vibration_mm_s": 1.543,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 12:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.609,
+    "vibration_mm_s": 1.564
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.873,
+    "forecast_vibration_mm_s": 1.533,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 13:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.308,
+    "vibration_mm_s": 1.673
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.575,
+    "forecast_vibration_mm_s": 1.538,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 13:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.452,
+    "vibration_mm_s": 1.295
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.459,
+    "forecast_vibration_mm_s": 1.53,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 14:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.777,
+    "vibration_mm_s": 1.508
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.355,
+    "forecast_vibration_mm_s": 1.522,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 14:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.56,
+    "vibration_mm_s": 1.49
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.299,
+    "forecast_vibration_mm_s": 1.522,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 15:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 63.571,
+    "vibration_mm_s": 1.594
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.224,
+    "forecast_vibration_mm_s": 1.514,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 15:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.21,
+    "vibration_mm_s": 1.728
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.167,
+    "forecast_vibration_mm_s": 1.517,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 16:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 61.582,
+    "vibration_mm_s": 1.607
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.23,
+    "forecast_vibration_mm_s": 1.518,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 16:50:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.285,
+    "vibration_mm_s": 1.555
+  },
+  {
+    "severity": "normal",
+    "reasons": [
+      "No demo alert conditions detected"
+    ],
+    "recommendations": [
+      "Continue monitoring simulated trends."
+    ],
+    "model_anomaly": false,
+    "forecast_bearing_temp_c": 62.186,
+    "forecast_vibration_mm_s": 1.51,
+    "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+    "timestamp": "2026-02-04 17:19:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "bearing_temp_c": 62.771,
+    "vibration_mm_s": 1.503
+  }
+]

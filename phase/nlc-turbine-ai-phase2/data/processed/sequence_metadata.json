@@ -1,0 +1,18 @@
+{
+  "features": [
+    "bearing_temp_c",
+    "vibration_mm_s",
+    "shaft_speed_rpm",
+    "steam_pressure_bar",
+    "oil_temp_c",
+    "oil_pressure_bar",
+    "turbine_load_mw"
+  ],
+  "targets": [
+    "bearing_temp_c",
+    "vibration_mm_s"
+  ],
+  "lookback": 60,
+  "horizon": 1,
+  "note": "Forecast target is standardized. Splits are independent; no windows cross boundaries. Labels are simulated."
+}

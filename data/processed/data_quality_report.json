@@ -1,0 +1,40 @@
+{
+  "rows": 50000,
+  "missing_by_sensor": {
+    "bearing_temp_c": 87,
+    "vibration_mm_s": 87,
+    "shaft_speed_rpm": 95,
+    "steam_pressure_bar": 117,
+    "oil_temp_c": 125,
+    "oil_pressure_bar": 100,
+    "turbine_load_mw": 100
+  },
+  "fault_counts": {
+    "normal": 44983,
+    "lubrication_issue": 1250,
+    "excessive_vibration": 1249,
+    "bearing_overheating": 1249,
+    "pressure_instability": 1249,
+    "sensor_spike": 20
+  },
+  "split_ranges": {
+    "train": {
+      "rows": 35000,
+      "start": "2026-01-01 00:00:00",
+      "end": "2026-01-25 07:19:00",
+      "fault_rows": 3762
+    },
+    "validation": {
+      "rows": 7500,
+      "start": "2026-01-25 07:20:00",
+      "end": "2026-01-30 12:19:00",
+      "fault_rows": 1252
+    },
+    "test": {
+      "rows": 7500,
+      "start": "2026-01-30 12:20:00",
+      "end": "2026-02-04 17:19:00",
+      "fault_rows": 3
+    }
+  }
+}

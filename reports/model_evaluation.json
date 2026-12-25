@@ -1,0 +1,58 @@
+{
+  "validation": {
+    "forecast": {
+      "bearing_temp_c": {
+        "mae": 0.6611532549064152,
+        "rmse": 0.8550855908174548
+      },
+      "vibration_mm_s": {
+        "mae": 0.095313581393743,
+        "rmse": 0.12363987802875533
+      }
+    },
+    "anomaly": {
+      "precision": 0.8691756272401434,
+      "recall": 0.7747603833865815,
+      "f1": 0.8192567567567568,
+      "confusion_matrix": [
+        [
+          6102,
+          146
+        ],
+        [
+          282,
+          970
+        ]
+      ],
+      "fault_rows": 1252
+    }
+  },
+  "test": {
+    "forecast": {
+      "bearing_temp_c": {
+        "mae": 0.6396821109355226,
+        "rmse": 0.8054549643095928
+      },
+      "vibration_mm_s": {
+        "mae": 0.08100900742027699,
+        "rmse": 0.10169014762881994
+      }
+    },
+    "anomaly": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confusion_matrix": [
+        [
+          7311,
+          186
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "fault_rows": 3
+    }
+  }
+}

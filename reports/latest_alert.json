@@ -1,0 +1,17 @@
+{
+  "severity": "normal",
+  "reasons": [
+    "No demo alert conditions detected"
+  ],
+  "recommendations": [
+    "Continue monitoring simulated trends."
+  ],
+  "model_anomaly": false,
+  "forecast_bearing_temp_c": 62.186,
+  "forecast_vibration_mm_s": 1.51,
+  "disclaimer": "Simulated decision support only. Not an NLC alarm, trip or maintenance authorization.",
+  "timestamp": "2026-02-04 17:19:00",
+  "turbine_id": "NLC-DEMO-T001",
+  "bearing_temp_c": 62.771,
+  "vibration_mm_s": 1.503
+}

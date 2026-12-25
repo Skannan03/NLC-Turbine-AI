@@ -1,0 +1,194 @@
+{
+  "disclaimer": "Independent synthetic scenarios; not validated against real plant faults or sensor specifications.",
+  "runs": {
+    "scenario_101": {
+      "rows": 12000,
+      "fault_rows": 2226,
+      "forecast": {
+        "bearing_temp_c": {
+          "lstm": {
+            "mae": 0.6645076990873107,
+            "rmse": 0.8373695339337078
+          },
+          "persistence": {
+            "mae": 0.8970763273139921,
+            "rmse": 1.1214373701589537
+          }
+        },
+        "vibration_mm_s": {
+          "lstm": {
+            "mae": 0.09305016934617273,
+            "rmse": 0.13142073341333624
+          },
+          "persistence": {
+            "mae": 0.12064012868355967,
+            "rmse": 0.15987882521734292
+          }
+        }
+      },
+      "anomaly": {
+        "precision": 0.866210329807094,
+        "recall": 0.6253369272237197,
+        "f1": 0.7263240281763632,
+        "confusion_matrix": [
+          [
+            9559,
+            215
+          ],
+          [
+            834,
+            1392
+          ]
+        ]
+      },
+      "by_fault_type": {
+        "normal": {
+          "rows": 9774,
+          "detected": 215
+        },
+        "lubrication_issue": {
+          "rows": 518,
+          "detected": 498
+        },
+        "bearing_overheating": {
+          "rows": 541,
+          "detected": 276
+        },
+        "excessive_vibration": {
+          "rows": 565,
+          "detected": 151
+        },
+        "pressure_instability": {
+          "rows": 602,
+          "detected": 467
+        }
+      }
+    },
+    "scenario_202": {
+      "rows": 12000,
+      "fault_rows": 2425,
+      "forecast": {
+        "bearing_temp_c": {
+          "lstm": {
+            "mae": 0.6729243978933447,
+            "rmse": 0.8515583807065426
+          },
+          "persistence": {
+            "mae": 0.9042933181193705,
+            "rmse": 1.1368505564335514
+          }
+        },
+        "vibration_mm_s": {
+          "lstm": {
+            "mae": 0.09464413043753052,
+            "rmse": 0.13387456597068007
+          },
+          "persistence": {
+            "mae": 0.1226528383401689,
+            "rmse": 0.16458110697321932
+          }
+        }
+      },
+      "anomaly": {
+        "precision": 0.8711401425178147,
+        "recall": 0.6049484536082474,
+        "f1": 0.7140423460696033,
+        "confusion_matrix": [
+          [
+            9358,
+            217
+          ],
+          [
+            958,
+            1467
+          ]
+        ]
+      },
+      "by_fault_type": {
+        "normal": {
+          "rows": 9575,
+          "detected": 217
+        },
+        "lubrication_issue": {
+          "rows": 616,
+          "detected": 566
+        },
+        "excessive_vibration": {
+          "rows": 614,
+          "detected": 109
+        },
+        "bearing_overheating": {
+          "rows": 534,
+          "detected": 290
+        },
+        "pressure_instability": {
+          "rows": 661,
+          "detected": 502
+        }
+      }
+    },
+    "scenario_303": {
+      "rows": 12000,
+      "fault_rows": 2366,
+      "forecast": {
+        "bearing_temp_c": {
+          "lstm": {
+            "mae": 0.6607279868834811,
+            "rmse": 0.8375851034536491
+          },
+          "persistence": {
+            "mae": 0.8981084493161481,
+            "rmse": 1.1331890137191976
+          }
+        },
+        "vibration_mm_s": {
+          "lstm": {
+            "mae": 0.09325332646867948,
+            "rmse": 0.13344389516101057
+          },
+          "persistence": {
+            "mae": 0.12170498552476224,
+            "rmse": 0.16382194675843456
+          }
+        }
+      },
+      "anomaly": {
+        "precision": 0.8681875792141952,
+        "recall": 0.5790363482671175,
+        "f1": 0.6947261663286004,
+        "confusion_matrix": [
+          [
+            9426,
+            208
+          ],
+          [
+            996,
+            1370
+          ]
+        ]
+      },
+      "by_fault_type": {
+        "normal": {
+          "rows": 9634,
+          "detected": 208
+        },
+        "lubrication_issue": {
+          "rows": 610,
+          "detected": 563
+        },
+        "bearing_overheating": {
+          "rows": 611,
+          "detected": 296
+        },
+        "pressure_instability": {
+          "rows": 502,
+          "detected": 384
+        },
+        "excessive_vibration": {
+          "rows": 643,
+          "detected": 127
+        }
+      }
+    }
+  }
+}
