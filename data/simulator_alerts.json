@@ -1,0 +1,537 @@
+[
+  {
+    "id": "715f66c0-0c28-4029-993b-d63e06ae9ee3",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:27:00|Bearing overheating|warning|76.288|1.584",
+    "created_at": "2026-12-25T16:47:42.691065+00:00",
+    "timestamp": "2026-01-30 13:27:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "warning",
+    "reasons": [
+      "bearing_temp_c=76.288: warning illustrative high threshold",
+      "oil_temp_c=48.420: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 13.486 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 76.288,
+    "actual_vibration_mm_s": 1.584,
+    "predicted_bearing_temp_c": 62.80157566687212,
+    "predicted_vibration_mm_s": 1.5430980503814302,
+    "source": "live_simulator"
+  },
+  {
+    "id": "7a9728b8-7b6f-4764-996e-b7e6a63bfd77",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:28:00|Bearing overheating|critical|82.651|1.388",
+    "created_at": "2026-12-25T16:47:45.330522+00:00",
+    "timestamp": "2026-01-30 13:28:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=82.651: critical illustrative high threshold",
+      "oil_temp_c=51.409: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 19.851 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 82.65100000000001,
+    "actual_vibration_mm_s": 1.388,
+    "predicted_bearing_temp_c": 62.80028891488651,
+    "predicted_vibration_mm_s": 1.5413697721994895,
+    "source": "live_simulator"
+  },
+  {
+    "id": "ef7482a5-1b75-4275-bc9d-4d71e710fb6d",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:29:00|Bearing overheating|critical|81.765|1.58",
+    "created_at": "2026-12-25T16:47:47.955074+00:00",
+    "timestamp": "2026-01-30 13:29:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=81.765: critical illustrative high threshold",
+      "oil_temp_c=51.319: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 18.936 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 81.765,
+    "actual_vibration_mm_s": 1.58,
+    "predicted_bearing_temp_c": 62.8292099008125,
+    "predicted_vibration_mm_s": 1.5383432055540838,
+    "source": "live_simulator"
+  },
+  {
+    "id": "dfae8315-f33a-4541-a03f-745126f1ae5a",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:30:00|Bearing overheating|critical|81.67|1.507",
+    "created_at": "2026-12-25T16:47:50.612992+00:00",
+    "timestamp": "2026-01-30 13:30:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=81.670: critical illustrative high threshold",
+      "oil_temp_c=50.815: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 18.805 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 81.67,
+    "actual_vibration_mm_s": 1.507,
+    "predicted_bearing_temp_c": 62.86497697117884,
+    "predicted_vibration_mm_s": 1.5366612641909152,
+    "source": "live_simulator"
+  },
+  {
+    "id": "b950ee69-60af-483d-b44a-e0cb27fa10b3",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:31:00|Bearing overheating|critical|81.489|1.597",
+    "created_at": "2026-12-25T16:47:53.266541+00:00",
+    "timestamp": "2026-01-30 13:31:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=81.489: critical illustrative high threshold",
+      "oil_temp_c=51.590: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 18.636 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 81.489,
+    "actual_vibration_mm_s": 1.597,
+    "predicted_bearing_temp_c": 62.8530878697403,
+    "predicted_vibration_mm_s": 1.5401042786031343,
+    "source": "live_simulator"
+  },
+  {
+    "id": "c125265e-045d-4f56-8b60-a21d0a510642",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:32:00|Bearing overheating|critical|82.077|1.605",
+    "created_at": "2026-12-25T16:47:55.898608+00:00",
+    "timestamp": "2026-01-30 13:32:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=82.077: critical illustrative high threshold",
+      "oil_temp_c=51.120: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 19.216 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 82.077,
+    "actual_vibration_mm_s": 1.605,
+    "predicted_bearing_temp_c": 62.861361298911085,
+    "predicted_vibration_mm_s": 1.5459580641226556,
+    "source": "live_simulator"
+  },
+  {
+    "id": "4fef5c3b-ef76-4cbc-a89b-de25c935b001",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:33:00|Bearing overheating|critical|81.664|1.618",
+    "created_at": "2026-12-25T16:47:58.516136+00:00",
+    "timestamp": "2026-01-30 13:33:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=81.664: critical illustrative high threshold",
+      "oil_temp_c=50.599: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 18.806 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 81.664,
+    "actual_vibration_mm_s": 1.618,
+    "predicted_bearing_temp_c": 62.857901864043484,
+    "predicted_vibration_mm_s": 1.5475388934377663,
+    "source": "live_simulator"
+  },
+  {
+    "id": "7c1bfbcf-8db5-4bde-8d7e-1bc7fa1a4285",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:34:00|Bearing overheating|critical|81.217|1.379",
+    "created_at": "2026-12-25T16:48:01.219473+00:00",
+    "timestamp": "2026-01-30 13:34:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=81.217: critical illustrative high threshold",
+      "oil_temp_c=50.549: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 18.380 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 81.21700000000001,
+    "actual_vibration_mm_s": 1.379,
+    "predicted_bearing_temp_c": 62.83689987636685,
+    "predicted_vibration_mm_s": 1.546181476549473,
+    "source": "live_simulator"
+  },
+  {
+    "id": "c2253acc-1a66-4a9d-9574-94bfcf85603d",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:35:00|Bearing overheating|critical|80.581|1.404",
+    "created_at": "2026-12-25T16:48:04.072637+00:00",
+    "timestamp": "2026-01-30 13:35:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=80.581: critical illustrative high threshold",
+      "oil_temp_c=50.315: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 17.805 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 80.581,
+    "actual_vibration_mm_s": 1.404,
+    "predicted_bearing_temp_c": 62.77608299382558,
+    "predicted_vibration_mm_s": 1.5469449472491135,
+    "source": "live_simulator"
+  },
+  {
+    "id": "91afcca0-049c-44c6-a2e3-767f6b411766",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:36:00|Bearing overheating|critical|80.179|1.325",
+    "created_at": "2026-12-25T16:48:06.810833+00:00",
+    "timestamp": "2026-01-30 13:36:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=80.179: critical illustrative high threshold",
+      "oil_temp_c=50.933: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 17.425 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 80.179,
+    "actual_vibration_mm_s": 1.325,
+    "predicted_bearing_temp_c": 62.75356037911533,
+    "predicted_vibration_mm_s": 1.5436250371573756,
+    "source": "live_simulator"
+  },
+  {
+    "id": "12be1fdb-1e17-41b9-acb9-fb349b616dd1",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:37:00|Bearing overheating|critical|81.524|1.509",
+    "created_at": "2026-12-25T16:48:09.541005+00:00",
+    "timestamp": "2026-01-30 13:37:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=81.524: critical illustrative high threshold",
+      "oil_temp_c=50.228: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 18.803 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 81.524,
+    "actual_vibration_mm_s": 1.509,
+    "predicted_bearing_temp_c": 62.72052305012037,
+    "predicted_vibration_mm_s": 1.539809601209057,
+    "source": "live_simulator"
+  },
+  {
+    "id": "bfaeb13b-12f6-43fe-b065-d1df43f6dab7",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:38:00|Bearing overheating|critical|82.474|1.509",
+    "created_at": "2026-12-25T16:48:12.376466+00:00",
+    "timestamp": "2026-01-30 13:38:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=82.474: critical illustrative high threshold",
+      "oil_temp_c=50.726: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 19.797 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 82.474,
+    "actual_vibration_mm_s": 1.509,
+    "predicted_bearing_temp_c": 62.67722880900863,
+    "predicted_vibration_mm_s": 1.537782858174262,
+    "source": "live_simulator"
+  },
+  {
+    "id": "19accbd9-296f-4eb8-b541-fe4ed464d0b3",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:39:00|Bearing overheating|critical|81.994|1.467",
+    "created_at": "2026-12-25T16:48:15.523958+00:00",
+    "timestamp": "2026-01-30 13:39:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Bearing overheating",
+    "severity": "critical",
+    "reasons": [
+      "bearing_temp_c=81.994: critical illustrative high threshold",
+      "oil_temp_c=51.099: warning illustrative high threshold",
+      "bearing_temp_c: actual/forecast difference 19.311 exceeds demo limit 2.5",
+      "Isolation Forest flagged unusual multivariate conditions"
+    ],
+    "recommendations": [
+      "Check bearing lubrication and cooling; verify temperature sensor.",
+      "Check lubricant condition and oil cooler performance.",
+      "Review trend history and confirm sensor calibration before investigation.",
+      "Review multivariate sensor trends and operating load; inspect only after verification."
+    ],
+    "model_anomaly": true,
+    "actual_bearing_temp_c": 81.994,
+    "actual_vibration_mm_s": 1.467,
+    "predicted_bearing_temp_c": 62.68298876116113,
+    "predicted_vibration_mm_s": 1.5356515848503125,
+    "source": "live_simulator"
+  },
+  {
+    "id": "89d6ce5e-52ac-4450-bf6f-ec699868147e",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:40:00|Excessive vibration|critical|61.784|8.071",
+    "created_at": "2026-12-25T16:48:17.201011+00:00",
+    "timestamp": "2026-01-30 13:40:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=8.071: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 6.539 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 61.784,
+    "actual_vibration_mm_s": 8.071,
+    "predicted_bearing_temp_c": 62.651723837757096,
+    "predicted_vibration_mm_s": 1.5322479099863278,
+    "source": "live_simulator"
+  },
+  {
+    "id": "640540ed-91b0-4fce-a63a-d1603dc44ba5",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:41:00|Excessive vibration|critical|62.892|7.805",
+    "created_at": "2026-12-25T16:48:19.935006+00:00",
+    "timestamp": "2026-01-30 13:41:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=7.805: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 6.269 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 62.892,
+    "actual_vibration_mm_s": 7.805000000000001,
+    "predicted_bearing_temp_c": 62.62970988349823,
+    "predicted_vibration_mm_s": 1.5364587542488544,
+    "source": "live_simulator"
+  },
+  {
+    "id": "c49380ba-2ac3-4c71-babe-8a3402e547ff",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:42:00|Excessive vibration|critical|61.527|7.872",
+    "created_at": "2026-12-25T16:48:22.802588+00:00",
+    "timestamp": "2026-01-30 13:42:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=7.872: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 6.339 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 61.527,
+    "actual_vibration_mm_s": 7.872,
+    "predicted_bearing_temp_c": 62.60711122070405,
+    "predicted_vibration_mm_s": 1.5334249521279562,
+    "source": "live_simulator"
+  },
+  {
+    "id": "e6ab57ac-cba5-44e7-9d9b-52d9070b65cb",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:43:00|Excessive vibration|critical|62.056|7.842",
+    "created_at": "2026-12-25T16:48:25.468857+00:00",
+    "timestamp": "2026-01-30 13:43:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=7.842: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 6.311 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 62.056,
+    "actual_vibration_mm_s": 7.8420000000000005,
+    "predicted_bearing_temp_c": 62.59747331823854,
+    "predicted_vibration_mm_s": 1.5312610745008606,
+    "source": "live_simulator"
+  },
+  {
+    "id": "1c5fb306-ff60-4d4f-8f80-492aa129d74c",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:44:00|Excessive vibration|critical|63.056|8.166",
+    "created_at": "2026-12-25T16:48:28.461595+00:00",
+    "timestamp": "2026-01-30 13:44:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=8.166: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 6.636 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 63.056,
+    "actual_vibration_mm_s": 8.166,
+    "predicted_bearing_temp_c": 62.580525011348286,
+    "predicted_vibration_mm_s": 1.5298061067285793,
+    "source": "live_simulator"
+  },
+  {
+    "id": "2d0ad957-aaaa-4c48-baec-2a20f6ef064d",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:45:00|Excessive vibration|critical|61.415|7.834",
+    "created_at": "2026-12-25T16:48:32.474277+00:00",
+    "timestamp": "2026-01-30 13:45:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=7.834: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 6.302 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 61.415,
+    "actual_vibration_mm_s": 7.8340000000000005,
+    "predicted_bearing_temp_c": 62.54083042137331,
+    "predicted_vibration_mm_s": 1.5319605990804679,
+    "source": "live_simulator"
+  },
+  {
+    "id": "264ad3ca-7cad-48e0-a80d-d31ce342811c",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:45:00|Excessive vibration|critical|61.415|5.434",
+    "created_at": "2026-12-25T16:50:58.639390+00:00",
+    "timestamp": "2026-01-30 13:45:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=5.434: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 3.902 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 61.415,
+    "actual_vibration_mm_s": 5.434,
+    "predicted_bearing_temp_c": 62.54083042137331,
+    "predicted_vibration_mm_s": 1.5319605990804679,
+    "source": "live_simulator"
+  },
+  {
+    "id": "447ff6e3-8675-4f2f-8d0c-d5595fa99c4b",
+    "event_key": "NLC-DEMO-T001|2026-01-30 13:20:00|Excessive vibration|critical|63.272|5.555",
+    "created_at": "2026-12-25T16:51:02.806056+00:00",
+    "timestamp": "2026-01-30 13:20:00",
+    "turbine_id": "NLC-DEMO-T001",
+    "scenario": "Excessive vibration",
+    "severity": "critical",
+    "reasons": [
+      "vibration_mm_s=5.555: critical illustrative high threshold",
+      "vibration_mm_s: actual/forecast difference 4.011 exceeds demo limit 0.45"
+    ],
+    "recommendations": [
+      "Review vibration spectrum, alignment, imbalance and sensor mounting.",
+      "Review trend history and confirm sensor calibration before investigation."
+    ],
+    "model_anomaly": false,
+    "actual_bearing_temp_c": 63.272,
+    "actual_vibration_mm_s": 5.555,
+    "predicted_bearing_temp_c": 62.83502189026776,
+    "predicted_vibration_mm_s": 1.5444159609780213,
+    "source": "live_simulator"
+  }
+]

@@ -643,7 +643,9 @@ elif page == "Fault Analysis":
             "Run python run_alerts.py "
             "to generate alert history."
         )
-
+    from dashboard.simulator_alerts import render as render_simulator_alerts
+    st.divider()
+    render_simulator_alerts()
 
 # ============================================================
 # 14. MODEL PERFORMANCE PAGE
@@ -747,7 +749,9 @@ elif page == "Maintenance":
     render_maintenance(
         str(row.turbine_id)
     )
-
+    from dashboard.simulator_maintenance import render as render_simulator_maintenance
+    render_simulator_maintenance()
+    st.divider()
 
 # ============================================================
 # 16. LIVE DIGITAL TWIN SIMULATOR

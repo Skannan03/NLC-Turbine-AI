@@ -1,4 +1,5 @@
 """Interactive replay of synthetic sensor rows with live model inference."""
+from utils.simulator_alert_store import save_alert
 from pathlib import Path
 import pandas as pd
 import numpy as np
@@ -51,6 +52,15 @@ def render(root):
         pred=lstm.predict(z[:60][None].astype('float32'),verbose=0)[0]*scaler.scale_[:2]+scaler.mean_[:2]
         anomaly=bool(forest.predict(z[-1:])[0]==-1)
         alert=evaluate_reading(window.iloc[-1].to_dict(),forecast=pred,anomaly=anomaly)
+        if alert['severity'] in ('warning', 'critical'):
+            save_alert(
+        turbine_id=str(window.turbine_id.iloc[-1]),
+        timestamp=str(window.timestamp.iloc[-1]),
+        scenario=state.live_scenario,
+        alert=alert,
+        actual=window.iloc[-1].to_dict(),
+        forecast=pred,
+            )
     except Exception as exc:st.error(f'Model inference error: {exc}');return
     st.write(f'**Step:** {idx+1}/{len(df)} | **Timestamp:** {window.timestamp.iloc[-1]} | **Severity:** {alert["severity"].upper()}')
     cols=st.columns(4)
