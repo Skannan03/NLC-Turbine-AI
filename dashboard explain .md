@@ -1,410 +1,289 @@
-🎓 How to Explain the NLC TURBINE AI Dashboard to a College Student
+# NLC TURBINE AI: How to Explain and Demonstrate the Streamlit Dashboard
 
-The easiest approach is to open the Streamlit dashboard and explain each feature while demonstrating it.
+**Audience:** College students with little or no knowledge of industrial monitoring or machine learning  
+**Application:** `app.py`  
+**Purpose:** A step-by-step teaching and demonstration guide
 
-Start with what the application does, then show how users interact with it.
+> **Important:** All sensor readings, faults, thresholds and inspection suggestions in this project are simulated. This is not real NLC plant telemetry, a validated turbine digital twin or a plant protection system.
 
-1. Introduction: What Is This Dashboard?
+## 1. Start with the big picture
 
-Tell the student:
+Say to the student:
 
-"Imagine you're an engineer working in a thermal power plant. Your job is to monitor a steam turbine and identify possible problems before they become serious.
+> Imagine you're an engineer in a thermal power plant. You need to monitor a steam turbine and investigate unusual behavior. Our application displays simulated sensor readings, forecasts future values and flags abnormal patterns. We use synthetic data because we do not have authorized real plant data.
 
-Instead of checking sensor readings manually, we've developed a dashboard that displays turbine conditions, predicts future sensor values and identifies unusual behavior using machine learning.
+**What each technology does:**
 
-Since we don't have actual power plant data, we've created simulated turbine data for this project."
+- **Python:** Main programming language.
+- **Streamlit:** Builds the interactive web dashboard.
+- **Pandas:** Loads and processes sensor data.
+- **Plotly:** Displays interactive charts.
+- **TensorFlow/Keras:** Runs the LSTM forecasting model.
+- **Scikit-learn:** Runs Isolation Forest anomaly detection.
+- **JSON/CSV:** Stores demonstration data, results and local maintenance notes.
 
-Start the application
+### Launch the application
 
-Open VS Code and run:
+Open VS Code in the project folder, activate the virtual environment and run:
 
+```powershell
 python -m streamlit run app.py
+```
 
+Open the local address shown in the terminal, usually `http://localhost:8501`. To stop Streamlit, press **Ctrl+C** in the terminal.
 
-Open the local address displayed in the terminal, usually:
+## 2. Dashboard walkthrough
 
-http://localhost:8501
+### Page 1: Overview
 
-Explain:
+**Say:**
 
-Python runs the application.
-Streamlit creates the web interface.
-app.py is the main dashboard program.
-Plotly creates interactive charts.
-2. Explain the Dashboard Pages
-🏠 Page 1: Overview
-What to show
+> This is the main monitoring screen. It gives a quick summary of the selected turbine reading.
 
-Open Overview from the sidebar.
+**Show:**
 
-Explain:
+| Item | Simple explanation |
+|---|---|
+| Bearing temperature | How hot the turbine bearing is |
+| Vibration | How much mechanical vibration is measured |
+| Turbine load | Simulated power output/load |
+| Oil pressure | Pressure in the lubrication system |
+| Temperature trend | How readings change over time |
 
-"This is the main monitoring screen. It gives an engineer a quick summary of the turbine's current operating condition."
+**Try:** Move the **Timeline Position** slider. Point out how the timestamp, cards and trends change. These are historical synthetic readings, not live plant data.
 
-Point out:
+### Page 2: Sensor Monitoring
 
-Parameter	Explanation
-Bearing Temperature	Shows how hot the turbine bearing is
-Vibration	Measures mechanical vibration
-Turbine Load	Shows the simulated power load
-Oil Pressure	Indicates lubrication pressure
-Temperature Chart	Shows how temperature changes over time
-Demonstration
+**Say:**
 
-Move the Timeline Position slider.
+> A turbine has several sensors. This page lets us select individual measurements and compare their trends.
 
-Explain:
+**Try:** Select bearing temperature, vibration and steam pressure. Observe their charts. Explain that an unusual trend may justify investigation, but does not prove a mechanical fault.
 
-"When we move this slider, we're selecting a different historical timestamp. The displayed sensor readings and trends update accordingly."
+**Concepts learned:** Time-series data, trend visualization, interactive filters.
 
-Important: This page displays historical synthetic data, not live measurements from a real turbine.
+### Page 3: AI Predictions
 
-📊 Page 2: Sensor Monitoring
+**Say:**
 
-Open Sensor Monitoring.
+> Our LSTM model looks at the previous 60 readings from seven sensors and predicts the next bearing temperature and vibration values.
 
-Explain:
+**Explain the graph:**
 
-"A turbine has several sensors. This page allows engineers to select individual sensors and study their behavior over time."
+- **Actual:** Simulated reading at that timestamp.
+- **Predicted:** LSTM forecast.
+- **Residual:** Absolute difference between actual and predicted.
 
-Demonstration
-Select Bearing Temperature.
-Select Vibration.
-Observe the charts.
-Select Steam Pressure.
-Compare the trends.
+**Illustrative example:** Actual temperature = 70.5 °C, predicted = 69.8 °C, absolute error = 0.7 °C. This example is not a particular dashboard result.
 
-Explain:
+**Why it matters:** A large residual can support an investigation, but prediction error alone does not diagnose a fault.
 
-"Suppose bearing temperature increases gradually. An engineer can use this graph to investigate whether the increase is related to load, lubrication or another operating condition."
+### Page 4: Fault Analysis
 
-What the student learns
-Time-series analysis
-Sensor monitoring
-Interactive visualization
-Identifying trends
-🤖 Page 3: AI Predictions
+**Say:**
 
-Open AI Predictions.
+> This page shows the abnormal scenarios intentionally included in the synthetic dataset.
 
-This is one of the most important pages.
+**Show the simulated fault categories:**
 
-Explain LSTM simply
+1. Bearing overheating
+2. Excessive vibration
+3. Lubrication issue
+4. Pressure instability
+5. Sensor spike
 
-"LSTM is a type of neural network that learns patterns from historical data.
+**Try:** Show the fault distribution chart and alert history. Clarify that synthetic fault labels come from the generator, while Isolation Forest independently flags unusual sensor combinations. It does not directly classify every fault type.
 
-In our project, it looks at the previous 60 sensor readings and predicts the next bearing temperature and vibration values."
+### Page 5: Model Performance
 
-Explain the graph
+**Say:**
 
-The chart contains:
+> A machine learning model must be evaluated. We compare its predictions against actual simulated readings and a simple baseline.
 
-Actual: The simulated sensor reading.
-Predicted: The value estimated by the LSTM model.
+| Metric | Meaning |
+|---|---|
+| MAE | Average absolute forecasting error; lower is better |
+| Precision | Of flagged anomalies, the proportion that were labelled faults |
+| Recall | Of labelled faults, the proportion detected |
+| F1-score | Balance between precision and recall |
 
-For example:
+**Actual synthetic evaluation summary:**
 
-Value	Temperature
-Actual	70.5°C
-Predicted	69.8°C
-Difference	0.7°C
+| Metric | Approximate average |
+|---|---:|
+| Isolation Forest precision | 86.85% |
+| Isolation Forest recall | 60.31% |
+| Isolation Forest F1 | 71.17% |
+| Bearing LSTM MAE | 0.666 °C |
+| Vibration LSTM MAE | 0.094 mm/s |
 
-Explain:
+**Explain honestly:** The LSTM beat a one-step persistence baseline on the three synthetic scenarios. Isolation Forest has fairly strong precision but misses many labelled fault records because recall is around 60%. These results do **not** establish real turbine reliability.
 
-"The difference between the actual and predicted reading is called the prediction error or residual. If the difference becomes unusually large, it may indicate abnormal behavior."
+### Page 6: Maintenance
 
-The example above is illustrative, not a specific dashboard result.
+**Say:**
 
-What the student learns
-Machine learning forecasting
-LSTM
-Actual versus predicted values
-Prediction errors
-🚨 Page 4: Fault Analysis
+> Detecting a possible problem is only the first step. An engineer also needs to investigate and document observations.
 
-Open Fault Analysis.
+**Try:**
 
-Explain:
-
-"This page shows the abnormal operating conditions included in our synthetic dataset."
-
-The simulated faults include:
-
-Bearing overheating
-Excessive vibration
-Lubrication issues
-Pressure instability
-Sensor spikes
-Demonstration
-
-Show the fault distribution chart.
-
-Explain:
-
-"The chart tells us how many records belong to each simulated fault category."
-
-Then show the alert history.
-
-Explain:
-
-"The alert engine uses sensor thresholds, LSTM prediction errors and Isolation Forest anomaly detection to identify conditions that may require investigation."
-
-Important distinction: The fault labels come from the synthetic data generator. The Isolation Forest independently flags unusual sensor combinations; it does not directly classify every fault type.
-
-📈 Page 5: Model Performance
-
-Open Model Performance.
-
-Explain:
-
-"Training a machine learning model is not enough. We need to evaluate how well it performs."
-
-Explain the metrics
-Metric	Simple meaning
-MAE	Average forecasting error
-Precision	How often flagged anomalies correspond to labelled faults
-Recall	How many labelled faults the model detects
-F1-score	Balance between precision and recall
-Show your actual results
-
-Across the three synthetic evaluation scenarios:
-
-Metric	Approximate result
-Isolation Forest Precision	86.85%
-Isolation Forest Recall	60.31%
-Isolation Forest F1	71.17%
-Bearing LSTM MAE	0.666°C
-Vibration LSTM MAE	0.094 mm/s
-
-Explain:
-
-"Our LSTM performed better than a simple persistence forecasting baseline on these simulated datasets.
-
-Our Isolation Forest has relatively strong precision, but its recall is around 60%. This means it still misses many simulated fault records."
-
-This is an important limitation to explain honestly.
-
-🔧 Page 6: Maintenance
-
-Open Maintenance.
-
-Explain:
-
-"Detecting an abnormal condition is only the first step. Engineers also need to investigate and document what they find."
-
-Demonstration
-Open the Maintenance page.
-Review the available alert explanation.
-Read the suggested inspections.
-Enter a maintenance note.
-Select a status.
-Click Save.
-
-Example note:
-
-Simulated inspection:
-Bearing temperature increased.
-
-Suggested checks:
-- Bearing lubrication
-- Cooling system
-- Temperature sensor validity
-
+1. Open the Maintenance page.
+2. Review the available alert explanation and suggested inspections.
+3. Enter an inspection note.
+4. Select **Open**, **Investigating** or **Closed**.
+5. Save the record.
+
+**Example note:**
+
+```text
+Simulated inspection: Bearing temperature increased.
+Suggested checks: lubrication, cooling and temperature sensor validity.
 Status: Investigating
+```
 
+**Storage:** Local JSON is appropriate for a single-user demonstration. It may not persist on public cloud hosting and is not a production maintenance system.
 
-Explain:
+### Page 7: Live Turbine Simulator
 
-"Our application stores these demonstration records locally using JSON files, so we don't need a separate database server."
+**Say:**
 
-Local JSON storage is suitable for a single-user demonstration. It may not persist reliably on cloud hosting.
+> This is the most interactive part. We can deliberately change simulated sensor values and observe how the trained models and alert rules respond.
 
-⚙️ Page 7: Live Turbine Simulator
+**Test A: Normal operation**
 
-This is the best feature to demonstrate to the student.
+1. Select **Normal**.
+2. Click **Reset**, then **Start**.
+3. Observe the readings, forecasts and anomaly status.
 
-Explain:
+**Test B: Bearing overheating**
 
-"Until now, we've been looking at historical simulated data. In this section, we can deliberately introduce an abnormal condition and observe how the AI system responds."
+1. Select **Bearing overheating**.
+2. Set fault intensity to 1.0.
+3. Click **Start**.
+4. Observe the modified bearing temperature, forecast, severity and reasons.
 
-Demonstration 1: Normal Operation
-Open Simulator.
-Select Normal.
-Click Reset.
-Click Start.
-Observe the readings and predictions.
+**Test C: Excessive vibration**
 
-Explain:
+1. Select **Excessive vibration**.
+2. Increase intensity.
+3. Observe the vibration value and Isolation Forest result.
 
-"The simulator moves through synthetic turbine readings. At each step, the system forecasts bearing temperature and vibration and checks the current sensor combination."
+**Test D: Combined fault**
 
-Demonstration 2: Bearing Overheating
-Select Bearing overheating.
-Set fault intensity to 1.0.
-Click Start.
-Observe the temperature reading.
-Review the alert severity and reasons.
+1. Select **Combined fault**.
+2. Observe multiple changed sensors and the resulting explanation.
+3. Click **Pause**, then **Reset**.
 
-Explain:
+**Important technical detail:** The live replay uses the preceding 60 readings for the LSTM forecast, injects a fault into the current simulated reading, and scores that current reading with Isolation Forest. This is a synthetic fault-injection replay, not a calibrated physical turbine model. Outcomes depend on the selected readings and model outputs.
 
-"We are artificially increasing the bearing temperature. The system compares the modified reading with the LSTM forecast, checks the illustrative temperature threshold and runs Isolation Forest."
+## 3. Explain `app.py` after showing the interface
 
-The alert outcome depends on the selected readings and model outputs.
+### Step 1: Import libraries
 
-Demonstration 3: Excessive Vibration
-Select Excessive vibration.
-Increase the fault intensity.
-Observe the vibration value.
-Check the anomaly result.
-Review the suggested inspections.
-
-Explain:
-
-"Higher vibration may be associated with several mechanical conditions. Our application flags the simulated abnormal reading, but it cannot determine the exact mechanical cause."
-
-Demonstration 4: Combined Fault
-
-Select Combined fault.
-
-Explain:
-
-"Real equipment can exhibit multiple abnormal signals at the same time. This scenario changes several sensor readings together, allowing us to test how the alert engine responds."
-
-Finally, click Pause and Reset.
-
-3. Explain How app.py Works
-
-After demonstrating the dashboard, open app.py in VS Code.
-
-Explain the code in this order.
-
-Step 1: Import libraries
+```python
 from pathlib import Path
 import json
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
+```
 
+- `Path`: Finds project files.
+- `json`: Reads stored alerts.
+- `pandas`: Handles tabular sensor readings.
+- `plotly`: Creates charts.
+- `streamlit`: Creates the website.
 
-Explain:
+### Step 2: Configure the page
 
-Path: Locates project files.
-json: Reads saved alert information.
-pandas: Loads and processes datasets.
-plotly: Creates interactive charts.
-streamlit: Builds the web application.
-Step 2: Configure the dashboard
+```python
 st.set_page_config(
     page_title="NLC TURBINE AI | Dashboard",
     page_icon="⚙️",
     layout="wide"
 )
+```
 
+This controls the browser title, icon and page width.
 
-Explain:
+### Step 3: Load sensor data
 
-"This controls the browser title, icon and page layout."
+Simplified example:
 
-Step 3: Load the dataset
-df = pd.read_csv(
-    "data/processed/test_clean.csv"
-)
+```python
+df = pd.read_csv("data/processed/test_clean.csv")
+```
 
+The real app uses a cached loading function and supports multiple datasets. A Pandas DataFrame is like a table with rows and columns.
 
-Explain:
+### Step 4: Build navigation
 
-"This loads the cleaned synthetic sensor readings into a Pandas DataFrame, which works like a table."
-
-Your actual application uses a cached loading function and supports multiple datasets.
-
-Step 4: Create sidebar navigation
+```python
 page = st.sidebar.radio(
     "Navigation",
     [
-        "Overview",
-        "Sensor Monitoring",
-        "AI Predictions",
-        "Fault Analysis",
-        "Model Performance",
-        "Maintenance",
-        "Simulator"
+        "Overview", "Sensor Monitoring", "AI Predictions",
+        "Fault Analysis", "Model Performance",
+        "Maintenance", "Simulator"
     ]
 )
+```
 
+The user selects which section to display.
 
-Explain:
+### Step 5: Show a selected page
 
-"This creates the navigation menu. When the user selects a page, Streamlit displays the corresponding section."
-
-Step 5: Display the selected page
+```python
 if page == "Overview":
     st.subheader("Turbine Overview")
-
 elif page == "Sensor Monitoring":
     st.subheader("Sensor Monitoring")
+```
 
+The conditions determine what the user sees.
 
-Explain:
+### Step 6: Load the simulator module
 
-"These conditions determine which dashboard content appears."
-
-Step 6: Connect the simulator
+```python
 elif page == "Simulator":
     from dashboard.live_simulator import render
     render(ROOT)
+```
 
+The simulator is in a separate file to keep `app.py` manageable.
 
-Explain:
+### Step 7: Understand Streamlit reruns
 
-"Instead of putting all simulator code inside app.py, we've placed it in a separate Python file. This makes the project easier to maintain."
+When a user changes a widget, Streamlit usually reruns the script. `st.cache_data` avoids repeatedly reading unchanged data, `st.cache_resource` helps reuse loaded models, and `st.session_state` remembers Start/Pause/Reset state between reruns.
 
-Step 7: Explain Streamlit's rerun behavior
+## 4. Explain the complete AI workflow
 
-Tell the student:
+**Example: Simulated excessive vibration**
 
-"When a user changes a slider or clicks a button, Streamlit normally reruns the application script. We use caching to avoid repeatedly loading large datasets and models, and session state to remember things like whether the simulator is running."
+1. The simulator changes the current vibration reading.
+2. The LSTM forecasts expected vibration using the previous 60 readings.
+3. The app calculates the difference between forecast and actual reading.
+4. Isolation Forest evaluates the current seven-sensor combination.
+5. The alert engine checks thresholds, forecast residuals and anomaly status.
+6. The dashboard displays severity, reasons and inspection suggestions.
+7. The user can record a maintenance note.
 
-This is especially important for understanding the Start, Pause and Reset controls.
+This is how data engineering, machine learning and the web application connect.
 
-4. Explain the Complete AI Workflow
+## 5. Five things the student should remember
 
-Use this example:
+1. **Purpose:** Demonstrate predictive maintenance using synthetic turbine readings.
+2. **LSTM:** Forecasts next-minute bearing temperature and vibration.
+3. **Isolation Forest:** Flags unusual combinations of sensor readings.
+4. **Streamlit:** Makes the models interactive and understandable.
+5. **Simulator:** Lets a user test synthetic fault conditions and review alerts.
 
-Suppose the simulated turbine develops abnormal vibration.
+## 6. Ready-to-say final explanation
 
-The simulator changes the vibration reading.
-The LSTM predicts the expected reading from the previous 60 observations.
-The application calculates the difference between predicted and actual vibration.
-Isolation Forest evaluates the current combination of seven sensor values.
-The alert engine checks illustrative thresholds and model signals.
-The dashboard displays the resulting alert and explanation.
-The user can record an inspection note.
+> NLC TURBINE AI is a complete machine learning demonstration. We generated synthetic turbine data, cleaned and analyzed it, trained LSTM for forecasting and Isolation Forest for anomaly detection, and combined the model outputs with illustrative threshold rules to produce explainable alerts. We then built a Streamlit dashboard where users can monitor sensor trends, compare predictions, inject faults and record maintenance notes. The main achievement is connecting data engineering, machine learning, software development and testing into one working application. It remains a synthetic prototype and would need real equipment data and extensive engineering validation before industrial use.
 
-This demonstrates how the project's different components work together.
+## 7. Teaching tip
 
-5. What Should the Student Remember?
+Demonstrate each dashboard page **first**, then open the corresponding Python code. A beginner understands code more easily when they have already seen what it produces.
 
-By the end of the explanation, the student should understand these five points:
-
-Purpose: The project demonstrates predictive maintenance using simulated turbine data.
-LSTM: Predicts future bearing temperature and vibration.
-Isolation Forest: Detects unusual combinations of sensor readings.
-Streamlit: Makes the machine learning results interactive and understandable.
-Simulator: Allows users to test synthetic abnormal conditions and observe the system's response.
-🎯 Final Explanation to Give the Student
-
-"NLC TURBINE AI is a complete machine learning demonstration project.
-
-We started by generating synthetic turbine data, then cleaned and analyzed it.
-
-We trained two machine learning models: LSTM for forecasting and Isolation Forest for anomaly detection.
-
-We combined their outputs with threshold rules to generate explainable alerts.
-
-Finally, we developed a Streamlit dashboard where users can monitor sensor readings, evaluate predictions, simulate faults and record maintenance inspections.
-
-The main achievement is that we've connected data engineering, machine learning, software development and testing into one working application.
-
-However, the system is still a prototype using synthetic data. It would require real equipment data and extensive engineering validation before any industrial use."
-
-Teaching tip: Demonstrate each dashboard page first, then open the corresponding Python code. This helps a beginner connect what they see on the screen with how the application works.
+**Project repository:** https://github.com/Skannan03/NLC-Turbine-AI
